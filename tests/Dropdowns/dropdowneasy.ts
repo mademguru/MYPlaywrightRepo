@@ -57,4 +57,10 @@ async function selectDropdownByIndex(locator:Locator, indexvalue: number): Promi
    await locator.selectOption({ index: indexvalue });
    const value: string=await locator.inputValue();
     expect(value).toBeDefined();
-}   
+}  
+
+async function selectDropdownByIndex(locator:Locator, indexvalue: number): Promise<void>{
+   await locator.selectOption({ index: indexvalue });
+   const value: string=await locator.inputValue();
+    expect(value).toBeDefined();
+}  
