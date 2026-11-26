@@ -1,0 +1,83 @@
+
+
+let myfruits=["apple", "banana", "cherry", "cherry", 'Guava'];
+
+let p=myfruits.indexOf("apple", myfruits.indexOf("apple")+1);
+
+let lastrepeatapple=myfruits.indexOf("apple", p+1);
+
+//1st
+//2nd=1st+1;
+//3rd=2nd+1;
+//4th=3rd+1;
+//Keep adding +1 to find subsequent occurrences of "apple" in the array
+
+
+Array.from({ length: myfruits.filter(fruit => fruit === "apple").length }, (_, i) => i);
+
+let result= Array.from('Playwright');
+console.log(result);
+
+console.log(Array.from(`123456789`));
+
+
+let result2= Array.from('Playwright');
+for(let res of result2){
+    console.log(res);
+}
+let result1= Array.from('Playwright');
+//convert prime location alphabet letters to uppercase
+let primeIndexedLetters = result1.filter((_, index) => {
+    if (index < 2) return false; // 0 and 1 are not prime
+    for (let i = 2; i <= Math.sqrt(index); i++) {
+        if (index % i === 0) return false;
+    }
+    return true;
+});
+console.log(primeIndexedLetters);
+
+let uppercasedPrimeIndexedLetters = result1.map((letter, index) => {
+    if (primeIndexedLetters.includes(letter)) {
+        return letter.toUpperCase();
+    }
+    return letter;
+});
+console.log(uppercasedPrimeIndexedLetters);
+
+
+let myname='Playwright';
+//convert prime numbers into uppercase letters in the name and print same string    
+let mynameArray = Array.from(myname);
+let primeIndexedLettersInName = mynameArray.filter((_, index) => {
+    if (index < 2) return false; // 0 and 1 are not prime
+    for (let i = 2; i <= Math.sqrt(index); i++) {
+        if (index % i === 0) return false;
+    }
+    return true;
+});
+console.log(primeIndexedLettersInName);
+
+let uppercasedPrimeIndexedLettersInName = mynameArray.map((letter ) => {
+    if (primeIndexedLettersInName.includes(letter)) {
+        return letter.toUpperCase();
+    }
+    return letter;
+});
+console.log(uppercasedPrimeIndexedLettersInName.join(''));
+
+let ja="guraumoahan";
+//remove non repeated characters from the string
+let jaArray = Array.from(ja);
+let nonRepeatedCharacters = jaArray.filter((char, index, arr) => arr.indexOf(char) === arr.lastIndexOf(char));
+console.log(nonRepeatedCharacters.join(''));    
+
+let ss="shamsundar";
+
+
+console.log(Array.from(ss).filter((char, index, arr)=> arr.indexOf(char)===arr.lastIndexOf(char)).join(''));
+
+
+//print repeated characters
+console.log(Array.from(ss).filter((char, index, arr)=> arr.indexOf(char)!==arr.lastIndexOf(char)).join(''));
+
+Array.from(ss).filter((char, index, arr)=> arr.indexOf(char)!==arr.lastIndexOf(char)).join('');

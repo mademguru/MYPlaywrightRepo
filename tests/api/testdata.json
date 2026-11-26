@@ -1,0 +1,8 @@
+{
+  "putRequest": {
+    "id": 1,
+    "name": "Sample Item",
+    "description": "Updated item description",
+    "status": "active"
+  }
+}

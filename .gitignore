@@ -1,0 +1,13 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Local test results are now stored in temp directory
+# But keep these in case any local results are generated
+test-results*
+playwright-report*
